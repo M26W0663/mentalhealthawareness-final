@@ -1,0 +1,311 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindful Abroad • Mental Health Awareness</title>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: linear-gradient(to bottom, #e0f7fa, #f3e5f5);
+        }
+        header {
+            background: linear-gradient(rgba(20,30,60,0.55), rgba(20,30,60,0.55)),
+                        url('https://images.unsplash.com/photo-1504198458649-3128b932f49e?auto=format&fit=crop&w=1600&q=80') center/cover;
+            color: white;
+            padding: 110px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+            font-weight: 700;
+            font-size: 3.8em;
+            letter-spacing: 1px;
+            text-shadow: 0 3px 12px rgba(0,0,0,0.6);
+        }
+        header .icon { font-size: 1em; }
+        header p.tagline {
+            font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+            font-size: 1.5em;
+            font-weight: 400;
+            margin-top: 10px;
+            opacity: 0.95;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                        url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80') center/cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        section { padding: 60px 20px; max-width: 1300px; margin: 0 auto; }
+        h2 {
+            font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+            font-weight: 600;
+            color: #0288d1;
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+        }
+
+        .topic-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px 20px;
+            margin: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: all 0.4s;
+            float: left;
+            width: 30%;
+            text-align: center;
+            cursor: pointer;
+            display: block;
+            text-decoration: none;
+            color: #333;
+        }
+        .topic-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(255,64,129,0.3);
+        }
+        .topic-card small { color: #ff4081; font-weight: 600; }
+
+        .care-section {
+            background: linear-gradient(135deg, #f8e1f4, #e0f7fa);
+            border-radius: 20px;
+            padding: 50px;
+            margin: 40px auto;
+            max-width: 1100px;
+        }
+        .care-intro {
+            max-width: 850px;
+            margin: 0 auto 35px auto;
+            text-align: center;
+            font-size: 1.15em;
+        }
+        .care-subheading {
+            font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+            font-weight: 600;
+            color: #0288d1;
+            font-size: 1.4em;
+            margin-bottom: 20px;
+        }
+        .care-list {
+            list-style: none;
+            margin: 0 0 35px 0;
+        }
+        .care-list li {
+            background: white;
+            border-radius: 15px;
+            padding: 20px 25px;
+            margin-bottom: 15px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+        }
+        .care-list li strong {
+            display: block;
+            color: #ff4081;
+            font-size: 1.15em;
+            margin-bottom: 6px;
+        }
+        .remember-box {
+            background: white;
+            border-radius: 15px;
+            padding: 25px 30px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+        }
+        .remember-box p strong { color: #0288d1; font-size: 1.15em; }
+        .remember-box ul { margin: 10px 0 0 20px; }
+        .remember-box li { margin-bottom: 8px; }
+
+        iframe { 
+            width: 100%; 
+            max-width: 800px; 
+            height: 450px; 
+            border-radius: 15px; 
+            margin: 30px auto; 
+            display: block; 
+        }
+
+        .video-link {
+            position: relative;
+            display: block;
+            max-width: 800px;
+            margin: 0 auto;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .video-thumb {
+            width: 100%;
+            display: block;
+        }
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            background: rgba(255,64,129,0.9);
+            color: white;
+            font-size: 2em;
+            border-radius: 50%;
+            text-align: center;
+        }
+
+        .helpline {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin: 40px auto;
+            max-width: 900px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border: 2px solid #29b6f6;
+        }
+        .helpline h2 { font-size: 1.8em; color: #ff4081; margin-bottom: 15px; }
+        .helpline a { color: #0288d1; font-weight: 600; }
+
+        .clear { clear: both; }
+        footer {
+            background: #263238;
+            color: #ddd;
+            text-align: center;
+            padding: 50px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1> Mindful Abroad</h1>
+        <p class="tagline">Mental Health Awareness</p>
+    </header>
+
+    <div class="hero">
+        <h2 style="font-size:2.8em;">Taking Care of Your Mind Matters</h2>
+    </div>
+
+    <!-- Introduction -->
+    <section style="background:#e0f7fa;">
+        <h2>What is Mental Health?</h2>
+        <div style="background:white; padding:40px; border-radius:20px; max-width:900px; margin:0 auto; box-shadow:0 10px 25px rgba(0,0,0,0.1);">
+            <p><strong>Mental health</strong> is our emotional, psychological, and social well-being. It affects how we think, feel, and act.</p>
+            <br>
+            <p>It varies from person to person and can change over time. Good mental health helps us handle stress, work productively, and enjoy life.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Explore Mental Health Topics</h2>
+        <a class="topic-card" href="https://www.nimh.nih.gov/health/topics/depression" target="_blank" rel="noopener">Depression<br><small>Learn more (NIMH)</small></a>
+        <a class="topic-card" href="https://www.nimh.nih.gov/health/topics/anxiety-disorders" target="_blank" rel="noopener">Anxiety Disorders<br><small>Learn more (NIMH)</small></a>
+        <a class="topic-card" href="https://www.helpguide.org/mental-health/stress/stress-management" target="_blank" rel="noopener">Stress Management<br><small>Learn more (HelpGuide)</small></a>
+        <a class="topic-card" href="https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms" target="_blank" rel="noopener">Panic Attacks<br><small>Learn more (NIMH)</small></a>
+        <a class="topic-card" href="https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd" target="_blank" rel="noopener">Trauma & PTSD<br><small>Learn more (NIMH)</small></a>
+        <a class="topic-card" href="https://www.sleepfoundation.org/insomnia" target="_blank" rel="noopener">Sleep Problems (Insomnia)<br><small>Learn more (Sleep Foundation)</small></a>
+        <div class="clear"></div>
+    </section>
+
+       <!-- Video -->
+    <section style="text-align:center; background:#e0f7fa;">
+        <h2>Helpful Video on Mental Health</h2>
+        <p style="max-width:800px; margin:0 auto 25px auto;">"Psychological Disorders" Crash Course Psychology #28, a friendly introduction to how we understand and treat mental health conditions.</p>
+        <iframe
+            src="https://www.youtube.com/embed/wuhJ-GkRRQc?autoplay=1&mute=1&rel=0"
+            title="Psychological Disorders - Crash Course Psychology"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+        <p style="margin-top:15px;"><small>Video plays muted: click the speaker icon on the player to unmute</small></p>
+    </section>
+
+    <!-- Self Care Section -->
+    <section class="care-section">
+        <h2 style="color:#ff4081;">How to Take Care of Your Mental Health &amp; Wellbeing</h2>
+        <p class="care-intro">Mental health is just as important as physical health. Taking care of your mind helps you manage stress, improve focus, build better relationships, and enjoy life more fully.</p>
+
+        <h3 class="care-subheading">Key Ways to Support Your Mental Wellbeing</h3>
+        <ul class="care-list">
+            <li>
+                <strong>🧘 Practice Mindfulness and Relaxation</strong>
+                Spend 5–10 minutes daily on deep breathing, meditation, or simple mindfulness exercises. This helps reduce anxiety and calms racing thoughts.
+            </li>
+            <li>
+                <strong>🏃 Stay Physically Active</strong>
+                Regular exercise (even walking 30 minutes a day) releases endorphins natural chemicals that improve mood and reduce stress.
+            </li>
+            <li>
+                <strong>😴 Maintain a Healthy Sleep Routine</strong>
+                Try to sleep 7–9 hours every night. Keep a consistent bedtime and avoid screens before sleep. Good sleep greatly improves emotional balance.
+            </li>
+            <li>
+                <strong>🥗 Eat a Balanced Diet</strong>
+                Eat regular meals rich in fruits, vegetables, whole grains, and proteins. Limit excessive caffeine, sugar, and junk food as they can affect mood.
+            </li>
+            <li>
+                <strong>🤝 Build and Maintain Social Connections</strong>
+                Stay in touch with family, friends, or other students. Talking about your feelings can reduce loneliness and provide emotional support.
+            </li>
+            <li>
+                <strong>🗂️ Manage Stress Effectively</strong>
+                Break big tasks into smaller steps, practice time management, and take regular breaks. Learn to say "no" when you feel overwhelmed.
+            </li>
+            <li>
+                <strong>🚫 Limit Alcohol and Avoid Drugs</strong>
+                Excessive alcohol or substance use can worsen mental health problems.
+            </li>
+            <li>
+                <strong>🙋 Seek Help When Needed</strong>
+                If you feel sad, anxious, or overwhelmed for more than two weeks, talk to someone you trust or contact a counselor. Asking for help is a sign of strength, not weakness.
+            </li>
+        </ul>
+
+        <div class="remember-box">
+            <p><strong>Remember:</strong></p>
+            <ul>
+                <li>Mental health can change over time it's okay to have ups and downs.</li>
+                <li>Taking small steps every day can make a big difference in how you feel.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Helpline -->
+    <section>
+        <div class="helpline">
+            <h2>Need to Talk to Someone?</h2>
+            <p>If you or someone you know is struggling, you don't have to face it alone. Here are trusted mental health support lines available in Japan:</p>
+            <p><strong>TELL Lifeline (English-speaking):</strong> Call 03-5774-0992 or toll-free 0800-300-8355 <a href="https://telljp.com/lifeline/" target="_blank" rel="noopener">telljp.com/lifeline</a></p>
+            <p><strong>Yorisoi Hotline (multilingual, 24/7):</strong> Call 0120-279-338 (press 2 for non-Japanese speakers)</p>
+            <p><strong>Emergency:</strong> Call 119 for an ambulance or 110 for police</p>
+            <p><strong>Outside Japan:</strong> Search "mental health helpline" plus your country name to find local support.</p>
+        </div>
+    </section>
+    
+  
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53104285.5194811!2d65.94512869999997!3d35.67137860000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601889b146861437%3A0x97ea1f3e3598b177!2sTokyo%20Mental%20Health%20Shintomi%20Therapy%20Office!5e0!3m2!1sen!2sjp!4v1784582459647!5m2!1sen!2sjp" 
+  width="600" 
+  height="450" 
+  style="border:0;"
+   allowfullscreen=""
+    loading="lazy" 
+    referrerpolicy="strict-origin-when-cross-origin">
+</iframe>
+    
+  </iframe>
+</div>
+
+   
+
+</body>
+</html>
